@@ -1,0 +1,61 @@
+EQUITY RESEARCH PORTFOLIO — DATA AUDIT NOTES
+Prepared: 24 November 2026
+Author: Tanishq Sachdeva, CA Finalist
+
+WHAT WAS CORRECTED
+1. J.K. Shah: corrected the detailed report's duplicate implied-upside figure from 25.2% to 19.9%.
+   Calculation: (₹225 / ₹187.72) - 1 = 19.87%, rounded to 19.9%.
+2. NVIDIA: corrected FY27 revenue planning estimate from $440bn to $423.7bn.
+   Calculation: Q1 FY27 $81.615bn + Q2 $96.221bn + Q3 $115.844bn + Q4 guidance midpoint $130.0bn
+   = $423.680bn, rounded to $423.7bn. Q4 guidance is $130bn ±3%, so FY27 is still an estimate.
+3. Profile: changed the About section to CA Finalist and removed repeated author/contact blocks from the website.
+4. Contact: consolidated website email and LinkedIn contact details into the About section and corrected the LinkedIn URL in the PDFs to linkedin.com/in/tanishqsachdevaa.
+5. PDFs: rebuilt all three reports with consistent typography, margins, hierarchy and page numbering.
+
+MARKET PRICE SNAPSHOTS
+- J.K. Shah: ₹187.72, NSE close 20 November 2026; market cap ₹1,811.62 crore per NSE quote.
+- Anthropic: $87.64, Nasdaq close 23 November 2026.
+- NVIDIA: $165.05, Nasdaq close 23 November 2026.
+These are dated historical closes, not live quotes. They should be refreshed before reusing the reports after this date.
+
+KEY CHECKED CALCULATIONS
+- J.K. Shah target upside: ₹225 / ₹187.72 - 1 = 19.87% (19.9%).
+- Anthropic target upside: $110 / $87.64 - 1 = 25.51% (25.5%).
+- NVIDIA target upside: $220 / $165.05 - 1 = 33.29% (33.3%).
+- J.K. Shah valuation bridge: FY27 normalised EBITDA ₹118.6 crore × 19.0x = ₹2,253.4 crore EV;
+  less ₹94.3 crore net debt = ₹2,159.1 crore equity value; divided by 9.65 crore shares
+  = ₹223.74/share, rounded to ₹225. 19.0x is an analyst assumption, not a peer median.
+- Anthropic revenue: 9M26 revenue $33.242bn; annualised mechanically at 12/9 = $44.323bn,
+  rounded to $44.3bn. This is an annualisation, not reported FY26 revenue.
+- Anthropic FY27 revenue scenario: $44.3bn × 1.65 = $73.1bn; × 20.0x = $1,462bn EV;
+  divided by 13.22bn stated diluted shares gives approximately $110.6/share before the report's
+  neutral net cash/debt adjustment. The 65% growth and 20.0x multiple are analyst assumptions.
+- NVIDIA FY27 revenue estimate: $423.7bn using three reported quarters and Q4 midpoint guidance.
+  It is not company-reported full-year revenue.
+
+PRIMARY SOURCES USED / RECOMMENDED FOR REFRESH
+J.K. Shah Information Memorandum (dated 5 Nov 2026):
+https://www.jkshahcommerceeducation.com/uploads/1793871378457-490061694.pdf
+NSE JKSHAH quote:
+https://www.nseindia.com/get-quotes/equity?symbol=JKSHAH
+NSE listing disclosure:
+https://nsearchives.nseindia.in/corporate/JKSHAH_18112026234025_REG30FSJSCEL.pdf
+Anthropic SEC S-1/A:
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm
+Anthropic IPO pricing:
+https://www.anthropic.com/news/anthropic-prices-initial-public-offering
+Anthropic IPO closing:
+https://www.anthropic.com/news/ipo-close
+NVIDIA FY26 annual report:
+https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf
+NVIDIA Q2 FY27 results (includes Q1 FY27 actuals):
+https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/
+NVIDIA Q2 FY27 results:
+https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027/
+NVIDIA Q3 FY27 results:
+https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/
+
+AUDIT LIMITATION
+This is a targeted source and arithmetic audit of key headline metrics and valuation bridges, not an independent audit opinion.
+The underlying analyst forecasts, multiples, WACC, terminal growth, scenario probabilities, peer selection and qualitative judgments remain assumptions.
+Market prices are snapshots and may move. Recheck the latest filings and exchange prices before using this work for an investment decision or later CV publication.
