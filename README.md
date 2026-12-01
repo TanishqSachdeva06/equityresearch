@@ -1,26 +1,35 @@
-# Equity Research Report — by Tanishq Sachdeva
+# Equity Research Journal — by Tanishq Sachdeva
 
 Public website: https://tanishqsachdeva06.github.io/equityresearch/
 
-## Run locally on Windows
-1. Download and extract the website package.
-2. Open the `EquityResearchReport_TanishqSachdeva` folder.
-3. Double-click `run_windows.bat`.
-4. Your browser opens at `http://localhost:8000`.
+This is a static, single-page equity research journal covering J.K. Shah Commerce Education, Anthropic and NVIDIA. It presents company research, financial analysis, valuation work, scenario assumptions and source references.
 
-This is a static website. It requires no Python packages. An internet connection is needed for external images and source links.
+## Run locally on Windows
+
+1. Install Python 3 for Windows and make sure the Python launcher (`py`) is available.
+2. Keep this folder intact after extracting the portfolio ZIP.
+3. Double-click `run_windows.bat`.
+4. The batch file starts Python's built-in local web server and opens `http://127.0.0.1:8000/`.
+5. To stop the server, return to the command window and press `Ctrl+C`.
+
+No third-party Python packages are needed for the website. Alternatively, open `index.html` directly in a modern browser. An internet connection is needed for externally hosted images and source links.
 
 ## Reports included
+
 - `JKSHAH_Equity_Research_Report.pdf`
 - `Anthropic_Equity_Research_Report.pdf`
 - `NVIDIA_Equity_Research_Report.pdf`
 
+The PDFs are separate report files. The website repair process does not rewrite them; `pdf_check.txt` identifies text that should be reviewed separately.
+
 ## Author
-Tanishq Sachdeva — CA Finalist.
-Email: work.tanishqsachdeva@gmail.com
+
+Tanishq Sachdeva — CA Finalist  
+Email: work.tanishqsachdeva@gmail.com  
 LinkedIn: https://linkedin.com/in/tanishqsachdevaa
 
 ## Research-use notice
-This is an independent research and learning project. Market prices are dated snapshots; forecasts, valuation multiples and scenario assumptions are the author's own. This is not investment advice or a solicitation to trade. Please review the linked filings and exchange data before relying on any figure.
 
-See `DATA_AUDIT_NOTES.txt` for key reconciliations, source references and audit limitations.
+This is an independent research and learning project. Market prices are dated snapshots, not live quotes. Forecasts, valuation multiples and scenario assumptions are the author's own. This is educational material, not investment advice or a solicitation to trade. Review the linked filings and exchange data before relying on any figure.
+
+See `DATA_AUDIT_NOTES.txt` for the key reconciliations, source references, calculations and items requiring a further check.

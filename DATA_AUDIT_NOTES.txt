@@ -1,61 +1,69 @@
 EQUITY RESEARCH PORTFOLIO — DATA AUDIT NOTES
-Prepared: 24 November 2026
+Prepared: 1 December 2026
 Author: Tanishq Sachdeva, CA Finalist
-
 WHAT WAS CORRECTED
-1. J.K. Shah: corrected the detailed report's duplicate implied-upside figure from 25.2% to 19.9%.
-   Calculation: (₹225 / ₹187.72) - 1 = 19.87%, rounded to 19.9%.
-2. NVIDIA: corrected FY27 revenue planning estimate from $440bn to $423.7bn.
-   Calculation: Q1 FY27 $81.615bn + Q2 $96.221bn + Q3 $115.844bn + Q4 guidance midpoint $130.0bn
-   = $423.680bn, rounded to $423.7bn. Q4 guidance is $130bn ±3%, so FY27 is still an estimate.
-3. Profile: changed the About section to CA Finalist and removed repeated author/contact blocks from the website.
-4. Contact: consolidated website email and LinkedIn contact details into the About section and corrected the LinkedIn URL in the PDFs to linkedin.com/in/tanishqsachdevaa.
-5. PDFs: rebuilt all three reports with consistent typography, margins, hierarchy and page numbering.
-
+1. J.K. Shah: the public-holding market value was recalculated from 96,506,610 shares, the ₹187.72 reference price and 67.97% public shareholding in the Information Memorandum. The revised calculated value is ₹1,231.36 crore (website display: ₹1,231 crore).
+2. J.K. Shah valuation: the existing 14.0x exit scenario is labelled separately from the 19.0x forward target-bridge assumption. Sensitivity values use the existing bridge inputs. No rating or target price was changed.
+3. J.K. Shah DCF wording: wording that described the DCF as a cross-check has been changed. WACC of 14% and terminal growth of 5.5% are reference inputs only; no DCF value is calculated in this edition.
+4. Anthropic IPO: the 1.127bn total shares are split between 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by existing holders. Total gross proceeds of approximately $93.5bn are distinguished from approximately $91.6bn received by Anthropic.
+5. Anthropic FY25 operating expenses: corrected $12.667bn to the filed $12.645bn. The reported operating loss of $8.060bn remains unchanged.
+6. NVIDIA: the leadership and Board-investigation wording reflects the 23 November 2026 SEC-filed announcement. The Q3 FY27 statement that no Data Center compute revenue from China was assumed in Q4 guidance is retained.
+7. Market capitalisation: the J.K. Shah, Anthropic and NVIDIA figures are recomputed from CONFIG share counts and prices. Anthropic's 13.22bn valuation-model share-base assumption is retained separately from the post-option share count used for its market capitalisation.
+8. DealBook source check: WBD's definitive proxy statement confirms Netflix's $5.8bn regulatory termination fee; Netflix's own investor release confirms the original $82.7bn enterprise value and $72.0bn equity value. The DealBook fact register now marks both claims VERIFIED.
+9. Dates and documentation: the website preparation date, DealBook research cut-off, repository instructions and DealBook CMA milestones are updated in the corresponding files.
 MARKET PRICE SNAPSHOTS
-- J.K. Shah: ₹187.72, NSE close 20 November 2026; market cap ₹1,811.62 crore per NSE quote.
+- J.K. Shah: ₹187.72, NSE close 20 November 2026.
 - Anthropic: $87.64, Nasdaq close 23 November 2026.
 - NVIDIA: $165.05, Nasdaq close 23 November 2026.
-These are dated historical closes, not live quotes. They should be refreshed before reusing the reports after this date.
-
+These are the historical prices supplied in the published edition. The official NSE and Nasdaq historical quote pages did not expose the dated close rows in this verification run, so the values have not been refreshed. They are not 1 December 2026 closing prices.
 KEY CHECKED CALCULATIONS
-- J.K. Shah target upside: ₹225 / ₹187.72 - 1 = 19.87% (19.9%).
-- Anthropic target upside: $110 / $87.64 - 1 = 25.51% (25.5%).
-- NVIDIA target upside: $220 / $165.05 - 1 = 33.29% (33.3%).
-- J.K. Shah valuation bridge: FY27 normalised EBITDA ₹118.6 crore × 19.0x = ₹2,253.4 crore EV;
-  less ₹94.3 crore net debt = ₹2,159.1 crore equity value; divided by 9.65 crore shares
-  = ₹223.74/share, rounded to ₹225. 19.0x is an analyst assumption, not a peer median.
-- Anthropic revenue: 9M26 revenue $33.242bn; annualised mechanically at 12/9 = $44.323bn,
-  rounded to $44.3bn. This is an annualisation, not reported FY26 revenue.
-- Anthropic FY27 revenue scenario: $44.3bn × 1.65 = $73.1bn; × 20.0x = $1,462bn EV;
-  divided by 13.22bn stated diluted shares gives approximately $110.6/share before the report's
-  neutral net cash/debt adjustment. The 65% growth and 20.0x multiple are analyst assumptions.
-- NVIDIA FY27 revenue estimate: $423.7bn using three reported quarters and Q4 midpoint guidance.
-  It is not company-reported full-year revenue.
-
+- J.K. Shah market capitalisation: 96,506,610 shares × ₹187.72 = ₹1,811.62 crore.
+- J.K. Shah public-holding value: ₹1,811.62 crore × 67.97% = ₹1,231.36 crore. The 67.97% shareholding percentage is from the Information Memorandum; the displayed rupee value is calculated at the reference price. A separate NSE free-float factor was not independently retrieved.
+- J.K. Shah target upside: ₹225.00 / ₹187.72 − 1 = 19.86% (19.9%).
+- Anthropic target upside: $110.00 / $87.64 − 1 = 25.51% (25.5%).
+- NVIDIA target upside: $220.00 / $165.05 − 1 = 33.29% (33.3%).
+- J.K. Shah valuation bridge: ₹118.60 crore × 19.0x = ₹2,253.40 crore EV; less ₹94.30 crore net debt = ₹2,159.10 crore equity; divided by 9.65 crore shares = ₹223.74 per share. The 19.0x forward multiple remains my assumption; the target remains ₹225.
+- J.K. Shah sensitivity: 14.0x = ₹162.29; 16.0x = ₹186.87; 19.0x = ₹223.74; 22.0x = ₹260.61 per share. Market-implied EV/EBITDA at ₹187.72 = 16.1x.
+- Anthropic IPO: 1,127,000,000 total shares × $83 = approximately $93.54bn total gross proceeds. Anthropic sold 1,103,351,354 shares (approximately $91.58bn gross); selling stockholders sold 23,648,646 shares (approximately $1.96bn gross). The company release says approximately $91.6bn of the total gross proceeds was received by Anthropic, before offering deductions.
+- Anthropic FY25 operating expenses: $12.645bn. Revenue of $4.585bn less operating expenses of $12.645bn = operating loss of $(8.060)bn. The filed loss is retained.
+- Anthropic market capitalisation: 13,366,642,276 post-option shares × $87.64 = approximately $1.17 trillion. The model's 13.22bn share-base assumption remains unchanged and is used only in the valuation scenario.
+- Anthropic revenue scenario retained from the published assumptions: 9M26 revenue of $33.242bn × 12/9 = $44.32bn annualised; × 1.65 = $73.13bn FY27 scenario revenue; × 20.0x = $1,462.65bn EV; divided by 13.22bn model shares = approximately $110.64 per share before the report's neutral net-cash/debt adjustment. The 65% growth and 20.0x multiple remain analyst assumptions; annualisation is not reported FY26 revenue.
+- NVIDIA market capitalisation: 24.1bn shares × $165.05 = approximately $3.98 trillion. The share count is rounded and dated 21 August 2026; it is not a 1 December count.
+- NVIDIA FY27 revenue planning estimate: $81.615bn + $96.221bn + $115.844bn + $130.0bn Q4 guidance midpoint = $423.68bn (rounded to $423.7bn). Q4 guidance is $130bn ±3%; this full-year figure is a planning estimate, not company-reported full-year revenue.
 PRIMARY SOURCES USED / RECOMMENDED FOR REFRESH
-J.K. Shah Information Memorandum (dated 5 Nov 2026):
+J.K. Shah Information Memorandum (share count and public shareholding):
 https://www.jkshahcommerceeducation.com/uploads/1793871378457-490061694.pdf
-NSE JKSHAH quote:
+NSE JKSHAH quote page (the dated historical close was not accessible in this run):
 https://www.nseindia.com/get-quotes/equity?symbol=JKSHAH
-NSE listing disclosure:
-https://nsearchives.nseindia.in/corporate/JKSHAH_18112026234025_REG30FSJSCEL.pdf
-Anthropic SEC S-1/A:
+Anthropic SEC S-1/A (FY25 operating expenses and operating loss):
 https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm
-Anthropic IPO pricing:
-https://www.anthropic.com/news/anthropic-prices-initial-public-offering
-Anthropic IPO closing:
+Anthropic final 424B4 (post-option share count):
+https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+Anthropic IPO closing announcement (share allocation and gross proceeds):
 https://www.anthropic.com/news/ipo-close
-NVIDIA FY26 annual report:
-https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf
-NVIDIA Q2 FY27 results (includes Q1 FY27 actuals):
-https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/
-NVIDIA Q2 FY27 results:
-https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027/
-NVIDIA Q3 FY27 results:
+NVIDIA 23 November 2026 SEC-filed leadership and Board announcement:
+https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
+NVIDIA Q3 FY27 earnings release (Q4 China Data Center compute guidance):
 https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/
-
+NVIDIA latest located Form 10-Q (rounded share count dated 21 August 2026):
+https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm
+WBD definitive proxy statement (Netflix $5.8bn regulatory termination fee):
+https://www.sec.gov/Archives/edgar/data/1437107/000119312526053002/d304272ddefm14a.htm
+Netflix investor release (original $82.7bn enterprise value):
+https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2025/NETFLIX-TO-ACQUIRE-WARNER-BROS--FOLLOWING-THE-SEPARATION-OF-DISCOVERY-GLOBAL-FOR-A-TOTAL-ENTERPRISE-VALUE-OF-82-7-BILLION-Equity-Value-of-72-0-Billion/default.aspx
+NASDAQ historical quote pages (the dated close rows were not accessible in this run):
+https://www.nasdaq.com/market-activity/stocks/ant/historical
+https://www.nasdaq.com/market-activity/stocks/nvda/historical
 AUDIT LIMITATION
-This is a targeted source and arithmetic audit of key headline metrics and valuation bridges, not an independent audit opinion.
-The underlying analyst forecasts, multiples, WACC, terminal growth, scenario probabilities, peer selection and qualitative judgments remain assumptions.
-Market prices are snapshots and may move. Recheck the latest filings and exchange prices before using this work for an investment decision or later CV publication.
+This is a targeted source and arithmetic audit of the figures discussed above, not an independent audit opinion. The three reference prices are retained historical snapshots because the official exchange quote rows could not be verified in this run. The 67.97% public-holding value is calculated from the Information Memorandum; an independent NSE free-float factor was not confirmed. NVIDIA's 24.1bn share count is rounded and dated, so its market capitalisation is approximate.
+The underlying analyst forecasts, growth rates, margins, multiples, WACC, terminal growth, scenario probabilities, peer selection and qualitative judgments remain assumptions. No DCF value is calculated for J.K. Shah.
+Market prices and share counts can change. Recheck exchange prices and later filings before using this work for an investment decision or later CV publication.
+CORRECTIONS IN THIS EDITION
+A2 — The displayed public-holding value was recalculated from the configured reference price, 96,506,610 shares and 67.97% Information Memorandum public shareholding. The NSE free-float field itself remains for manual confirmation.
+A3 — The 14.0x exit scenario and 19.0x forward target-bridge assumption are labelled separately. The sensitivity table is calculated from ₹118.6 crore normalised EBITDA, ₹94.3 crore net debt and 9.65 crore shares. At 14.0x, the same bridge gives about ₹162 per share, below the ₹187.72 reference price; the BUY case depends on the 19.0x forward multiple being justified.
+A4 — Website sentence changed: “Target derived from a forward normalised EV/EBITDA calculation; DCF is a cross-check.” → “Target derived from a forward normalised EV/EBITDA calculation. WACC of 14% and terminal growth of 5.5% are shown for reference; a full DCF valuation is not part of this version.”
+A4 — Website sentence changed: “Primary method: EV/EBITDA cross-check plus a simplified FCFF DCF.” → “Primary method: forward EV/EBITDA valuation bridge. WACC of 14% and terminal growth of 5.5% are listed for reference; a full DCF valuation is not part of this version.”
+A4 — Website sentence changed: “A DCF is a cross-check; the target is not derived from an unsupported terminal-value shortcut.” → “WACC of 14% and terminal growth of 5.5% are listed for reference only; no full DCF value is calculated in this edition.”
+A5 — IPO wording now distinguishes the 1.127bn total shares and $93.5bn total gross proceeds from the 1,103,351,354 shares sold by Anthropic and approximately $91.6bn received by the company.
+A6 — FY25 total operating expenses changed from $12.667bn to $12.645bn; operating loss (8.060) remains unchanged.
+A7 — NVIDIA leadership wording and the Board-investigation status were updated to the 23 November SEC-filed announcement. The Q4 statement that no Data Center compute revenue from China was assumed is retained.
