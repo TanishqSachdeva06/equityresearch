@@ -67,3 +67,19 @@ A4 — Website sentence changed: “A DCF is a cross-check; the target is not de
 A5 — IPO wording now distinguishes the 1.127bn total shares and $93.5bn total gross proceeds from the 1,103,351,354 shares sold by Anthropic and approximately $91.6bn received by the company.
 A6 — FY25 total operating expenses changed from $12.667bn to $12.645bn; operating loss (8.060) remains unchanged.
 A7 — NVIDIA leadership wording and the Board-investigation status were updated to the 23 November SEC-filed announcement. The Q4 statement that no Data Center compute revenue from China was assumed is retained.
+
+EDITION 2.2 — FINAL AUDIT (1 December 2026)
+Arithmetic recomputed from the figures shown on the page; all matched to the displayed rounding:
+- J.K. Shah: total income, revenue growth (60.1%, 65.1%), EBITDA/total income, EBITDA/revenue, PAT, finance-cost, D&A and other-income ratios; FY27 bridge ₹322.3 Cr × 1.15 × 32% = ₹118.6 Cr; × 19.0x − ₹94.3 Cr ÷ 9.65 Cr = ₹223.7; sensitivity ₹162.29 / ₹186.87 / ₹223.74 / ₹260.61; market-implied 16.1x; upside 19.9%.
+- Anthropic: revenue growth (841%, 1,088%, 1,206%), compute, personnel, S&M, operating and net margins for FY23–9M26; revenue less operating expenses equals operating loss in every period; $33.242bn × 12/9 × 1.65 × 20.0x ÷ 13.22bn = $110.6; upside 25.5%; market capitalisation ~$1.17T.
+- NVIDIA: revenue growth, gross/operating/net/OCF/FCF margins and capex ratios FY24–FY26; FCF = OCF − capex in every year; FY27 revenue $423.68bn; Q3 FY27 +103% YoY; $8.80 × 25x = $220; upside 33.3%; market capitalisation ~$3.98T.
+Wording corrected in edition 2.2 (no rating, target or assumption changed):
+- J.K. Shah ₹223.7 bridge value now stated as "set at ₹225, rounded to the nearest ₹5".
+- Anthropic: "a 30x sales multiple" replaced by the model's 20.0x; market-implied ~15.8x FY27E revenue added.
+- NVIDIA and J.K. Shah: methodology text no longer implies a calculated DCF value; NVIDIA verdict no longer says "blended DCF".
+- NVIDIA market-cap basis stated (24.1bn shares, 10-Q); market-implied ~18.8x FY28E EPS added.
+- Disclosures no longer describe the J.K. Shah price as "verified".
+Items for the author's judgement (not changed):
+- J.K. Shah FY26: EBITDA − finance costs − D&A = ₹80.19 Cr versus reported PBT of ₹68.04 Cr; the ₹12.15 Cr gap reflects other/exceptional items in the IM and should be named if the table is extended.
+- NVIDIA FY28 EPS of $8.80 on 25% revenue growth implies roughly a 40% net margin (about 24bn diluted shares), versus 55.6% in FY26. That is a conservative assumption; consider stating the margin explicitly or revisiting it.
+- Anthropic's model uses 13.22bn shares; using the 13.37bn post-option count gives about $109.4 rather than $110.6. The $110 target holds either way.
