@@ -20,7 +20,7 @@ No third-party Python packages are needed for the website. Alternatively, open `
 - `Anthropic_Equity_Research_Report.pdf`
 - `NVIDIA_Equity_Research_Report.pdf`
 
-The PDFs are separate report files. The website repair process does not rewrite them; `pdf_check.txt` identifies text that should be reviewed separately.
+Each PDF is generated from the corresponding company sections of the website (1 December 2026 edition), so figures, tables and corrections match the live page.
 
 ## Author
 
